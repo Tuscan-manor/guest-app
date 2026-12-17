@@ -6,72 +6,162 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#354b3b">
 <title>Tuscan Manor | Guest Guide</title>
+
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#f7f4ed;color:#393b34;font-family:Arial,sans-serif}
-header{background:#354b3b;color:white;text-align:center;padding:48px 20px}
-header small{letter-spacing:5px;color:#d8c8a7}
-header h1{font:normal 38px Georgia,serif;margin:15px 0}
-header p{font-size:14px;color:#eee8dc}
-main{max-width:650px;margin:auto;padding:22px 17px 45px}
-.intro{text-align:center;line-height:1.7}
+body{
+ margin:0;
+ background:#f7f4ed;
+ color:#393b34;
+ font-family:Arial,sans-serif;
+}
+.hero{
+ min-height:440px;
+ background:
+ linear-gradient(to bottom,rgba(0,0,0,.12),rgba(0,0,0,.55)),
+ url('tuscan-manor-front.jpeg') center 48%/cover;
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ color:white;
+ padding:35px 15px;
+}
+.hero small{
+ letter-spacing:5px;
+ color:#eee0c4;
+ font-size:12px;
+}
+.hero h1{
+ font:normal 43px Georgia,serif;
+ margin:16px 0;
+ text-shadow:0 2px 8px #0008;
+}
+.hero p{
+ font:italic 17px Georgia,serif;
+}
+.hero .location{
+ font:12px Arial,sans-serif;
+ letter-spacing:2px;
+}
+main{
+ max-width:700px;
+ margin:auto;
+ padding:25px 17px 45px;
+}
+.intro{text-align:center;line-height:1.8;padding:8px 5px 20px}
 h2,h3{font-family:Georgia,serif;font-weight:normal;color:#354b3b}
-h2{font-size:27px}
-.menu{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
-.menu button{background:white;border:1px solid #e6dfd1;border-radius:12px;padding:19px 8px;min-height:100px;color:#354b3b;font-size:14px;cursor:pointer}
-.menu span{display:block;font-size:26px;margin-bottom:10px}
-.info{display:none;background:white;border-radius:12px;padding:22px;margin-top:20px;line-height:1.8;font-size:14px}
+h2{font-size:28px}
+.menu{
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
+ margin-top:22px;
+}
+.menu button{
+ background:white;
+ border:1px solid #e6dfd1;
+ border-radius:12px;
+ padding:19px 8px;
+ min-height:100px;
+ color:#354b3b;
+ font-size:14px;
+ cursor:pointer;
+}
+.menu button span{
+ display:block;
+ font-size:26px;
+ margin-bottom:10px;
+}
+.info{
+ display:none;
+ background:white;
+ border-radius:12px;
+ padding:22px;
+ margin-top:20px;
+ line-height:1.8;
+ font-size:14px;
+}
 .info.active{display:block}
 .info h3{font-size:23px}
-.info button{background:#354b3b;color:white;border:0;border-radius:6px;padding:10px 15px}
-footer{background:#354b3b;color:white;text-align:center;padding:28px;line-height:1.8;font-size:13px}
-a{color:#354b3b}
-.contact{display:inline-block;background:#354b3b;color:white!important;padding:13px 20px;border-radius:7px;text-decoration:none}
+.info button{
+ background:#354b3b;
+ color:white;
+ border:0;
+ border-radius:6px;
+ padding:11px 16px;
+ cursor:pointer;
+}
+footer{
+ background:#354b3b;
+ color:white;
+ text-align:center;
+ padding:28px;
+ line-height:1.9;
+ font-size:13px;
+}
+.contact{
+ display:inline-block;
+ background:#354b3b;
+ color:white!important;
+ padding:13px 20px;
+ border-radius:7px;
+ text-decoration:none;
+}
+@media(max-width:400px){
+ .hero{min-height:350px}
+ .hero h1{font-size:34px}
+}
 </style>
 </head>
+
 <body>
 
-<header>
-<small>WELCOME TO</small>
-<h1>TUSCAN MANOR</h1>
-<p>Your peaceful country escape</p>
-<p>Hartbeespoort · South Africa</p>
-</header>
+<section class="hero">
+ <small>WELCOME TO</small>
+ <h1>TUSCAN MANOR</h1>
+ <p>Your home away from home</p>
+ <div class="location">HARTBEESPOORT · SOUTH AFRICA</div>
+</section>
 
 <main>
+
 <div class="intro">
-<h2>It's lovely to have you here!</h2>
-<p>Welcome to Tuscan Manor. We hope you enjoy your stay, relax and make wonderful memories.</p>
-<p>This guide contains useful information to make your visit comfortable and enjoyable.</p>
+ <h2>It's lovely to have you here!</h2>
+ <p>Welcome to Tuscan Manor. We are delighted to have you as our guests.</p>
+ <p>Relax, unwind and enjoy our peaceful country setting. This guide contains everything you need for a comfortable and memorable stay.</p>
 </div>
 
 <div class="menu">
-<button onclick="show('arrival')"><span>🔑</span>Arrival & Check-in</button>
-<button onclick="show('facilities')"><span>🏡</span>The Property</button>
-<button onclick="show('pool')"><span>🏊</span>Pool & Safety</button>
-<button onclick="show('wifi')"><span>📶</span>Wi-Fi & TV</button>
-<button onclick="show('kitchen')"><span>🍽️</span>Kitchen & Braai</button>
-<button onclick="show('rules')"><span>📋</span>House Rules</button>
-<button onclick="show('explore')"><span>📍</span>Explore Harties</button>
-<button onclick="show('checkout')"><span>🧳</span>Check-out</button>
-<button onclick="show('contact')"><span>☎️</span>Contact Us</button>
+ <button onclick="show('arrival')"><span>🔑</span>Arrival & Check-in</button>
+ <button onclick="show('facilities')"><span>🏡</span>The Property</button>
+ <button onclick="show('pool')"><span>🏊</span>Pool & Safety</button>
+ <button onclick="show('wifi')"><span>📶</span>Wi-Fi & TV</button>
+ <button onclick="show('kitchen')"><span>🍽️</span>Kitchen & Braai</button>
+ <button onclick="show('rules')"><span>📋</span>House Rules</button>
+ <button onclick="show('explore')"><span>📍</span>Explore Harties</button>
+ <button onclick="show('checkout')"><span>🧳</span>Check-out</button>
+ <button onclick="show('contact')"><span>☎️</span>Contact Us</button>
 </div>
 
 <div id="information" class="info"></div>
 </main>
 
 <footer>
-<strong>TUSCAN MANOR</strong><br>
-A little country luxury.<br>
-Thank you for choosing to stay with us.
+ <strong>TUSCAN MANOR</strong><br>
+ Your home away from home.<br>
+ Hartbeespoort · South Africa<br>
+ We hope you enjoy every moment of your stay.
 </footer>
 
 <script>
 const pages={
+
 arrival:`<h3>Arrival & Check-in</h3>
 <p>Welcome to Tuscan Manor!</p>
 <p>Your check-in time and arrival arrangements will be confirmed before your stay.</p>
-<p>Your gate access instructions and key information will be sent to you privately before arrival.</p>`,
+<p>Your gate access instructions and key information will be sent privately before arrival.</p>`,
 
 facilities:`<h3>Your Home Away From Home</h3>
 <p>Tuscan Manor is a private country accommodation establishment just outside Hartbeespoort, approximately 30 minutes from Pretoria.</p>
@@ -83,16 +173,14 @@ facilities:`<h3>Your Home Away From Home</h3>
 <li>Built-in braai</li>
 <li>Private guest garden</li>
 <li>Swimming pool</li>
-</ul>
-<p>Make yourself at home and enjoy the peaceful surroundings.</p>`,
+</ul>`,
 
 pool:`<h3>Swimming Pool & Safety</h3>
 <p>Please enjoy the swimming pool responsibly.</p>
-<p><strong>Important safety rules:</strong></p>
 <ul>
 <li>Children must always be supervised by an adult.</li>
 <li>Never leave children unattended near the pool.</li>
-<li>The sliding glass door provides controlled access to the pool area. Please keep it closed.</li>
+<li>The sliding glass door controls access to the pool area. Please keep it closed.</li>
 <li>No running or rough play around the pool.</li>
 <li>Swimming is at your own risk.</li>
 </ul>
@@ -101,13 +189,13 @@ pool:`<h3>Swimming Pool & Safety</h3>
 wifi:`<h3>Wi-Fi & Entertainment</h3>
 <p>Your Wi-Fi network and password will be provided separately by your host.</p>
 <p>The television uses Chromecast. You can cast compatible entertainment from your own device.</p>
-<p>Please remember to sign out of your personal streaming accounts before departure.</p>`,
+<p>Please remember to sign out of personal streaming accounts before departure.</p>`,
 
 kitchen:`<h3>Kitchen & Braai</h3>
 <p>The kitchen is fully equipped for your self-catering stay.</p>
 <p>A built-in braai is available for your enjoyment.</p>
 <p>Please clean cooking equipment and braai facilities after use.</p>
-<p>Kindly ensure that all fires are completely extinguished.</p>`,
+<p>Ensure that all fires are completely extinguished.</p>`,
 
 rules:`<h3>House Rules</h3>
 <ul>
@@ -116,18 +204,18 @@ rules:`<h3>House Rules</h3>
 <li>No fireworks are allowed.</li>
 <li>Please keep noise at a considerate level.</li>
 <li>Only registered guests may stay overnight.</li>
-<li>Please report any damage or maintenance problems to your host.</li>
+<li>Please report any damage or maintenance problems.</li>
 <li>Guests are responsible for supervising their children.</li>
 </ul>
 <p>Thank you for helping us keep Tuscan Manor beautiful.</p>`,
 
 explore:`<h3>Explore Hartbeespoort</h3>
 <p>Discover the beautiful Hartbeespoort area during your stay.</p>
-<p>There are lovely restaurants, coffee shops, markets, shops and attractions to explore.</p>
-<p>We will be adding our favourite local recommendations here.</p>`,
+<p>Enjoy local restaurants, coffee shops, markets, shopping and attractions.</p>
+<p>Our favourite local recommendations will be added here.</p>`,
 
 checkout:`<h3>Before You Leave</h3>
-<p>Check-out time will be confirmed in your booking arrangements.</p>
+<p>Your check-out time will be confirmed in your booking arrangements.</p>
 <p>Before departure, please:</p>
 <ul>
 <li>Switch off lights and appliances.</li>
@@ -145,15 +233,16 @@ contact:`<h3>Need Assistance?</h3>
 };
 
 function show(page){
-const box=document.getElementById('information');
-box.innerHTML=pages[page]+'<p><button onclick="closeInfo()">← Back to menu</button></p>';
-box.classList.add('active');
-box.scrollIntoView({behavior:'smooth',block:'nearest'});
+ const box=document.getElementById('information');
+ box.innerHTML=pages[page]+'<p><button onclick="closeInfo()">← Back to menu</button></p>';
+ box.classList.add('active');
+ box.scrollIntoView({behavior:'smooth',block:'nearest'});
 }
+
 function closeInfo(){
-const box=document.getElementById('information');
-box.classList.remove('active');
+ document.getElementById('information').classList.remove('active');
 }
 </script>
+
 </body>
 </html>
