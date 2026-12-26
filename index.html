@@ -443,6 +443,40 @@ function show(page){
 function closeInfo(){
  document.getElementById('information').classList.remove('active');
 }
+ document.querySelectorAll('img').forEach(img => {
+  img.style.cursor = 'zoom-in';
+
+  img.addEventListener('click', function() {
+    const overlay = document.createElement('div');
+
+    overlay.style.cssText = `
+      position:fixed;
+      inset:0;
+      background:rgba(0,0,0,0.92);
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      z-index:99999;
+      padding:20px;
+      cursor:zoom-out;
+    `;
+
+    const enlarged = document.createElement('img');
+    enlarged.src = this.src;
+
+    enlarged.style.cssText = `
+      max-width:95%;
+      max-height:90%;
+      object-fit:contain;
+      border-radius:8px;
+    `;
+
+    overlay.appendChild(enlarged);
+    document.body.appendChild(overlay);
+
+    overlay.onclick = () => overlay.remove();
+  });
+});
 </script>
 
 </body>
